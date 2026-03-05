@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>My English Story</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#2c3e50,#4ca1af);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.container{
+background: rgba(0,0,0,0.6);
+padding:30px;
+border-radius:15px;
+max-width:700px;
+margin:auto;
+}
+
+h1{
+color:#ffd700;
+}
+
+.story{
+margin-top:20px;
+font-size:18px;
+line-height:1.6;
+}
+
+.stars{
+font-size:35px;
+cursor:pointer;
+margin-top:20px;
+}
+
+.star:hover{
+color:gold;
+}
+
+#thanks{
+display:none;
+font-size:20px;
+margin-top:20px;
+color:#00ffcc;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+background:#ffd700;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffcc00;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+<h1>📖 My English Story</h1>
+
+<div class="story">
+
+Last summer, I experienced something that changed the way I see life. I was travelling alone by train to visit my cousin in Alexandria. Everything was normal until the train suddenly stopped in the middle of nowhere.
+
+The air conditioning stopped working and many passengers began to complain loudly. I felt nervous because I had an important meeting the next day. However, an old man sitting next to me started telling stories about his adventures when he was young.
+
+His stories were fascinating and slowly everyone around us became quiet and listened carefully. The stressful situation suddenly turned into a peaceful and enjoyable moment.
+
+When the train finally started moving again, I realized that sometimes unexpected delays can lead to beautiful experiences.
+
+</div>
+
+<h2>⭐ Rate My Story</h2>
+
+<div class="stars">
+<span class="star" onclick="rate(1)">⭐</span>
+<span class="star" onclick="rate(2)">⭐</span>
+<span class="star" onclick="rate(3)">⭐</span>
+<span class="star" onclick="rate(4)">⭐</span>
+<span class="star" onclick="rate(5)">⭐</span>
+</div>
+
+<div id="thanks">
+Thank you for reading my story! 😊
+</div>
+
+<br><br>
+
+<h3>Submit your rating</h3>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScASxl21imfZLc_gNt6myrMxe_6TavdQx67oLyDd1x2v835UA/viewform?usp=dialog" target="_blank">
+<button>
+Submit Rating
+</button>
+</a>
+
+</div>
+
+<script>
+
+function rate(score){
+document.getElementById("thanks").style.display="block";
+console.log("Rating:",score);
+}
+
+</script>
+
+</body>
+</html>
